@@ -1,0 +1,20 @@
+# External datasets (~3.25 GB) & large experiment caches
+/datasets/
+results/records_cache_*.pkl
+
+# Paper, templates, conferences & paper-generation scripts
+/final_paper/
+/Conferences/
+/conference-template-a4.docx
+scripts/build_ieee_paper.py
+scripts/convert_template.ps1
+scripts/package_final_submission.py
+*.docx
+*.pdf
+
+# Python, test & editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+*.tmp

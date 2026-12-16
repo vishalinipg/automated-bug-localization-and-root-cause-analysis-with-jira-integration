@@ -1,0 +1,12 @@
+{
+  "n_replayed": 30,
+  "top1": 0.5667,
+  "top5": 0.7667,
+  "top10": 0.8333,
+  "mrr": 0.6487,
+  "map": 0.6487,
+  "citation_valid_rate": 1.0,
+  "mean_latency_ms": 653.91,
+  "median_latency_ms": 598.11,
+  "p95_latency_ms": 913.07
+}

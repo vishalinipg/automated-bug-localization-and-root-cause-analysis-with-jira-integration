@@ -1,0 +1,38 @@
+{
+  "label_validation_40bugs": {
+    "total_bugs": 40,
+    "java_bugs": 20,
+    "python_bugs": 20,
+    "raw_patch_source_purity_count": 37,
+    "raw_patch_source_purity_rate": 0.925,
+    "java_raw_purity": "20/20 (100.0%)",
+    "python_raw_purity": "17/20 (85.0%)",
+    "flagged_test_fixture_bugs": [
+      "python/black-6",
+      "python/black-14",
+      "python/black-23"
+    ],
+    "post_audit_verified_source_only_count": 40,
+    "independent_inter_annotator_agreement_claimed": false,
+    "pre_audit_archive": "results/pre_audit_label_validation_sheet.csv",
+    "provenance_note": "Submitted pre-audit annotator columns copied changed_source_files verbatim; post-audit verified labels remove 3 Python test fixtures (tests/data/python37.py, python2_unicode_literals.py, tests/function.py) and confirm 40/40 alignment with src/datasets/loaders.py."
+  },
+  "rca_validation_20bugs": {
+    "total_bugs": 20,
+    "annotator_raw_agreement_count": 13,
+    "annotator_raw_agreement_rate": 0.65,
+    "cohens_kappa_cause": 0.4615,
+    "model_B_exact_correct_count": 3,
+    "model_B_accuracy": 0.15,
+    "n_adjudicated_gt_classes_represented": 6,
+    "model_B_macro_f1_over_6_adjudicated_gt_classes": 0.1414,
+    "n_true_pred_classes_represented": 7,
+    "model_B_macro_f1_over_7_represented_true_pred_classes": 0.1212,
+    "mean_relevance_0_1": 0.2975,
+    "mean_sufficiency_0_1": 0.15,
+    "mean_completeness_0_1": 0.1375,
+    "java_accuracy": 0.1,
+    "python_accuracy": 0.2,
+    "pre_audit_archive": "results/pre_audit_rca_pilot_20bugs_annotation.csv"
+  }
+}

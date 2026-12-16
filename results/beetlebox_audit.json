@@ -1,0 +1,56 @@
+{
+  "train": {
+    "rows": 10191,
+    "columns": [
+      "status",
+      "repo_name",
+      "repo_url",
+      "issue_id",
+      "updated_files",
+      "title",
+      "body",
+      "issue_url",
+      "pull_url",
+      "before_fix_sha",
+      "after_fix_sha",
+      "report_datetime",
+      "language",
+      "commit_datetime"
+    ],
+    "languages": {
+      "c++": 3317,
+      "java": 2414,
+      "python": 2270,
+      "javascript": 1513,
+      "go": 677
+    },
+    "n_repos": 13
+  },
+  "test": {
+    "rows": 10445,
+    "columns": [
+      "status",
+      "repo_name",
+      "repo_url",
+      "issue_id",
+      "updated_files",
+      "title",
+      "body",
+      "issue_url",
+      "pull_url",
+      "before_fix_sha",
+      "after_fix_sha",
+      "report_datetime",
+      "language",
+      "commit_datetime"
+    ],
+    "languages": {
+      "c++": 3865,
+      "javascript": 2632,
+      "java": 1891,
+      "python": 1743,
+      "go": 314
+    },
+    "n_repos": 18
+  }
+}

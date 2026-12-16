@@ -1,0 +1,570 @@
+{
+  "java": {
+    "summary": {
+      "n": 50,
+      "top1": 0.2,
+      "top5": 0.56,
+      "top10": 0.72,
+      "mrr": 0.3772956218441443,
+      "map": 0.3561449816105091,
+      "runtime_sec": 57.81,
+      "device": "cuda"
+    },
+    "per_bug": [
+      {
+        "bug_id": "java/Collections-1",
+        "blaze_first": 14.0,
+        "blaze_rr": 0.07142857142857142,
+        "blaze_ap": 0.07142857142857142
+      },
+      {
+        "bug_id": "java/Collections-2",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/Collections-3",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/Collections-4",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.3333333333333333
+      },
+      {
+        "bug_id": "java/Collections-5",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/Compress-1",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/Compress-2",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/Compress-3",
+        "blaze_first": 5.0,
+        "blaze_rr": 0.2,
+        "blaze_ap": 0.2
+      },
+      {
+        "bug_id": "java/Compress-4",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.37987012987012986
+      },
+      {
+        "bug_id": "java/Compress-5",
+        "blaze_first": 4.0,
+        "blaze_rr": 0.25,
+        "blaze_ap": 0.25
+      },
+      {
+        "bug_id": "java/JacksonCore-1",
+        "blaze_first": 4.0,
+        "blaze_rr": 0.25,
+        "blaze_ap": 0.20192307692307693
+      },
+      {
+        "bug_id": "java/JacksonCore-2",
+        "blaze_first": 11.0,
+        "blaze_rr": 0.09090909090909091,
+        "blaze_ap": 0.10101010101010101
+      },
+      {
+        "bug_id": "java/JacksonCore-3",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/JacksonCore-4",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.3333333333333333
+      },
+      {
+        "bug_id": "java/JacksonCore-5",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/JacksonDatabind-1",
+        "blaze_first": 77.0,
+        "blaze_rr": 0.012987012987012988,
+        "blaze_ap": 0.012987012987012988
+      },
+      {
+        "bug_id": "java/JacksonDatabind-2",
+        "blaze_first": 359.0,
+        "blaze_rr": 0.002785515320334262,
+        "blaze_ap": 0.002785515320334262
+      },
+      {
+        "bug_id": "java/JacksonDatabind-3",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/JacksonDatabind-4",
+        "blaze_first": 30.0,
+        "blaze_rr": 0.03333333333333333,
+        "blaze_ap": 0.03333333333333333
+      },
+      {
+        "bug_id": "java/JacksonDatabind-5",
+        "blaze_first": 16.0,
+        "blaze_rr": 0.0625,
+        "blaze_ap": 0.0625
+      },
+      {
+        "bug_id": "java/JacksonXml-1",
+        "blaze_first": 23.0,
+        "blaze_rr": 0.043478260869565216,
+        "blaze_ap": 0.043478260869565216
+      },
+      {
+        "bug_id": "java/JacksonXml-2",
+        "blaze_first": 12.0,
+        "blaze_rr": 0.08333333333333333,
+        "blaze_ap": 0.08333333333333333
+      },
+      {
+        "bug_id": "java/JacksonXml-3",
+        "blaze_first": 7.0,
+        "blaze_rr": 0.14285714285714285,
+        "blaze_ap": 0.14285714285714285
+      },
+      {
+        "bug_id": "java/JacksonXml-4",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/JacksonXml-5",
+        "blaze_first": 21.0,
+        "blaze_rr": 0.047619047619047616,
+        "blaze_ap": 0.047619047619047616
+      },
+      {
+        "bug_id": "java/Jsoup-1",
+        "blaze_first": 6.0,
+        "blaze_rr": 0.16666666666666666,
+        "blaze_ap": 0.16666666666666666
+      },
+      {
+        "bug_id": "java/Jsoup-2",
+        "blaze_first": 10.0,
+        "blaze_rr": 0.1,
+        "blaze_ap": 0.1
+      },
+      {
+        "bug_id": "java/Jsoup-3",
+        "blaze_first": 14.0,
+        "blaze_rr": 0.07142857142857142,
+        "blaze_ap": 0.13075396825396826
+      },
+      {
+        "bug_id": "java/Jsoup-4",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/Jsoup-5",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/JxPath-1",
+        "blaze_first": 24.0,
+        "blaze_rr": 0.041666666666666664,
+        "blaze_ap": 0.03970125786163522
+      },
+      {
+        "bug_id": "java/JxPath-2",
+        "blaze_first": 6.0,
+        "blaze_rr": 0.16666666666666666,
+        "blaze_ap": 0.16666666666666666
+      },
+      {
+        "bug_id": "java/JxPath-3",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/JxPath-4",
+        "blaze_first": 6.0,
+        "blaze_rr": 0.16666666666666666,
+        "blaze_ap": 0.10555555555555556
+      },
+      {
+        "bug_id": "java/JxPath-5",
+        "blaze_first": 6.0,
+        "blaze_rr": 0.16666666666666666,
+        "blaze_ap": 0.16666666666666666
+      },
+      {
+        "bug_id": "java/Math-1",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5833333333333333
+      },
+      {
+        "bug_id": "java/Math-2",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/Math-3",
+        "blaze_first": 20.0,
+        "blaze_rr": 0.05,
+        "blaze_ap": 0.05
+      },
+      {
+        "bug_id": "java/Math-4",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/Math-5",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "java/Mockito-1",
+        "blaze_first": 6.0,
+        "blaze_rr": 0.16666666666666666,
+        "blaze_ap": 0.16666666666666666
+      },
+      {
+        "bug_id": "java/Mockito-2",
+        "blaze_first": 8.0,
+        "blaze_rr": 0.125,
+        "blaze_ap": 0.125
+      },
+      {
+        "bug_id": "java/Mockito-3",
+        "blaze_first": 22.0,
+        "blaze_rr": 0.045454545454545456,
+        "blaze_ap": 0.045454545454545456
+      },
+      {
+        "bug_id": "java/Mockito-4",
+        "blaze_first": 25.0,
+        "blaze_rr": 0.04,
+        "blaze_ap": 0.04
+      },
+      {
+        "bug_id": "java/Mockito-5",
+        "blaze_first": 5.0,
+        "blaze_rr": 0.2,
+        "blaze_ap": 0.2
+      },
+      {
+        "bug_id": "java/Time-1",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 0.5126582278481012
+      },
+      {
+        "bug_id": "java/Time-2",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 0.5083333333333333
+      },
+      {
+        "bug_id": "java/Time-3",
+        "blaze_first": 5.0,
+        "blaze_rr": 0.2,
+        "blaze_ap": 0.2
+      },
+      {
+        "bug_id": "java/Time-4",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "java/Time-5",
+        "blaze_first": 5.0,
+        "blaze_rr": 0.2,
+        "blaze_ap": 0.2
+      }
+    ]
+  },
+  "python": {
+    "summary": {
+      "n": 40,
+      "top1": 0.3,
+      "top5": 0.525,
+      "top10": 0.675,
+      "mrr": 0.410776685602915,
+      "map": 0.38663902649581494,
+      "runtime_sec": 56.69,
+      "device": "cuda"
+    },
+    "per_bug": [
+      {
+        "bug_id": "python/ansible-1",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "python/ansible-2",
+        "blaze_first": 10.0,
+        "blaze_rr": 0.1,
+        "blaze_ap": 0.1
+      },
+      {
+        "bug_id": "python/ansible-3",
+        "blaze_first": 7.0,
+        "blaze_rr": 0.14285714285714285,
+        "blaze_ap": 0.14285714285714285
+      },
+      {
+        "bug_id": "python/ansible-4",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/ansible-5",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.3333333333333333
+      },
+      {
+        "bug_id": "python/fastapi-1",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 0.3323697663096397
+      },
+      {
+        "bug_id": "python/fastapi-2",
+        "blaze_first": 14.0,
+        "blaze_rr": 0.07142857142857142,
+        "blaze_ap": 0.07142857142857142
+      },
+      {
+        "bug_id": "python/fastapi-3",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/fastapi-4",
+        "blaze_first": 8.0,
+        "blaze_rr": 0.125,
+        "blaze_ap": 0.125
+      },
+      {
+        "bug_id": "python/fastapi-5",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/keras-1",
+        "blaze_first": 5.0,
+        "blaze_rr": 0.2,
+        "blaze_ap": 0.10635386119257088
+      },
+      {
+        "bug_id": "python/keras-2",
+        "blaze_first": 49.0,
+        "blaze_rr": 0.02040816326530612,
+        "blaze_ap": 0.02040816326530612
+      },
+      {
+        "bug_id": "python/keras-3",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/keras-4",
+        "blaze_first": 6.0,
+        "blaze_rr": 0.16666666666666666,
+        "blaze_ap": 0.16666666666666666
+      },
+      {
+        "bug_id": "python/keras-5",
+        "blaze_first": 48.0,
+        "blaze_rr": 0.020833333333333332,
+        "blaze_ap": 0.020833333333333332
+      },
+      {
+        "bug_id": "python/matplotlib-1",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.12902837902837902
+      },
+      {
+        "bug_id": "python/matplotlib-2",
+        "blaze_first": 51.0,
+        "blaze_rr": 0.0196078431372549,
+        "blaze_ap": 0.0196078431372549
+      },
+      {
+        "bug_id": "python/matplotlib-3",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/matplotlib-4",
+        "blaze_first": 58.0,
+        "blaze_rr": 0.017241379310344827,
+        "blaze_ap": 0.01731634182908546
+      },
+      {
+        "bug_id": "python/matplotlib-5",
+        "blaze_first": 96.0,
+        "blaze_rr": 0.010416666666666666,
+        "blaze_ap": 0.010416666666666666
+      },
+      {
+        "bug_id": "python/scrapy-1",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/scrapy-2",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.3333333333333333
+      },
+      {
+        "bug_id": "python/scrapy-3",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "python/scrapy-4",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/scrapy-5",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/spacy-1",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/spacy-2",
+        "blaze_first": 45.0,
+        "blaze_rr": 0.022222222222222223,
+        "blaze_ap": 0.022222222222222223
+      },
+      {
+        "bug_id": "python/spacy-3",
+        "blaze_first": 241.0,
+        "blaze_rr": 0.004149377593360996,
+        "blaze_ap": 0.004149377593360996
+      },
+      {
+        "bug_id": "python/spacy-4",
+        "blaze_first": 88.0,
+        "blaze_rr": 0.011363636363636364,
+        "blaze_ap": 0.011363636363636364
+      },
+      {
+        "bug_id": "python/spacy-5",
+        "blaze_first": 43.0,
+        "blaze_rr": 0.023255813953488372,
+        "blaze_ap": 0.023255813953488372
+      },
+      {
+        "bug_id": "python/tornado-1",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.3333333333333333
+      },
+      {
+        "bug_id": "python/tornado-2",
+        "blaze_first": 8.0,
+        "blaze_rr": 0.125,
+        "blaze_ap": 0.125
+      },
+      {
+        "bug_id": "python/tornado-3",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/tornado-4",
+        "blaze_first": 2.0,
+        "blaze_rr": 0.5,
+        "blaze_ap": 0.5
+      },
+      {
+        "bug_id": "python/tornado-5",
+        "blaze_first": 3.0,
+        "blaze_rr": 0.3333333333333333,
+        "blaze_ap": 0.3333333333333333
+      },
+      {
+        "bug_id": "python/youtube-dl-1",
+        "blaze_first": 23.0,
+        "blaze_rr": 0.043478260869565216,
+        "blaze_ap": 0.043478260869565216
+      },
+      {
+        "bug_id": "python/youtube-dl-2",
+        "blaze_first": 564.0,
+        "blaze_rr": 0.0017730496453900709,
+        "blaze_ap": 0.0017730496453900709
+      },
+      {
+        "bug_id": "python/youtube-dl-3",
+        "blaze_first": 8.0,
+        "blaze_rr": 0.125,
+        "blaze_ap": 0.125
+      },
+      {
+        "bug_id": "python/youtube-dl-4",
+        "blaze_first": 1.0,
+        "blaze_rr": 1.0,
+        "blaze_ap": 1.0
+      },
+      {
+        "bug_id": "python/youtube-dl-5",
+        "blaze_first": 73.0,
+        "blaze_rr": 0.0136986301369863,
+        "blaze_ap": 0.0136986301369863
+      }
+    ]
+  }
+}

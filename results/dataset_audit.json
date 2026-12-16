@@ -1,0 +1,416 @@
+{
+  "defects4j": {
+    "projects": [
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Chart",
+        "bugs": 26,
+        "with_url": 8,
+        "with_trigger": 26,
+        "with_modified_classes": 26,
+        "with_patch": 26,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Cli",
+        "bugs": 39,
+        "with_url": 39,
+        "with_trigger": 39,
+        "with_modified_classes": 39,
+        "with_patch": 39,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Closure",
+        "bugs": 174,
+        "with_url": 174,
+        "with_trigger": 174,
+        "with_modified_classes": 174,
+        "with_patch": 174,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Codec",
+        "bugs": 18,
+        "with_url": 18,
+        "with_trigger": 18,
+        "with_modified_classes": 18,
+        "with_patch": 18,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Collections",
+        "bugs": 28,
+        "with_url": 28,
+        "with_trigger": 28,
+        "with_modified_classes": 28,
+        "with_patch": 28,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Compress",
+        "bugs": 47,
+        "with_url": 47,
+        "with_trigger": 47,
+        "with_modified_classes": 47,
+        "with_patch": 47,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Csv",
+        "bugs": 16,
+        "with_url": 16,
+        "with_trigger": 16,
+        "with_modified_classes": 16,
+        "with_patch": 16,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Gson",
+        "bugs": 18,
+        "with_url": 18,
+        "with_trigger": 18,
+        "with_modified_classes": 18,
+        "with_patch": 18,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "JacksonCore",
+        "bugs": 26,
+        "with_url": 26,
+        "with_trigger": 26,
+        "with_modified_classes": 26,
+        "with_patch": 26,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "JacksonDatabind",
+        "bugs": 110,
+        "with_url": 110,
+        "with_trigger": 110,
+        "with_modified_classes": 110,
+        "with_patch": 110,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "JacksonXml",
+        "bugs": 6,
+        "with_url": 6,
+        "with_trigger": 6,
+        "with_modified_classes": 6,
+        "with_patch": 6,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Jsoup",
+        "bugs": 93,
+        "with_url": 93,
+        "with_trigger": 93,
+        "with_modified_classes": 93,
+        "with_patch": 93,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "JxPath",
+        "bugs": 22,
+        "with_url": 22,
+        "with_trigger": 22,
+        "with_modified_classes": 22,
+        "with_patch": 22,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Lang",
+        "bugs": 61,
+        "with_url": 61,
+        "with_trigger": 61,
+        "with_modified_classes": 61,
+        "with_patch": 61,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Math",
+        "bugs": 106,
+        "with_url": 106,
+        "with_trigger": 106,
+        "with_modified_classes": 106,
+        "with_patch": 106,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Mockito",
+        "bugs": 38,
+        "with_url": 38,
+        "with_trigger": 38,
+        "with_modified_classes": 38,
+        "with_patch": 38,
+        "repo_url": ""
+      },
+      {
+        "dataset": "Defects4J",
+        "language": "Java",
+        "project": "Time",
+        "bugs": 26,
+        "with_url": 26,
+        "with_trigger": 26,
+        "with_modified_classes": 26,
+        "with_patch": 26,
+        "repo_url": ""
+      }
+    ],
+    "totals": {
+      "bugs": 854,
+      "with_url": 836,
+      "with_trigger": 854,
+      "with_modified_classes": 854,
+      "with_patch": 854
+    }
+  },
+  "bugsinpy": {
+    "projects": [
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "PySnooper",
+        "bugs": 3,
+        "with_info": 3,
+        "with_patch": 3,
+        "with_non_test_py": 3,
+        "with_run_test": 3,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/cool-RR/PySnooper"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "ansible",
+        "bugs": 18,
+        "with_info": 18,
+        "with_patch": 18,
+        "with_non_test_py": 18,
+        "with_run_test": 18,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/ansible/ansible"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "black",
+        "bugs": 23,
+        "with_info": 23,
+        "with_patch": 23,
+        "with_non_test_py": 23,
+        "with_run_test": 23,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/psf/black"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "cookiecutter",
+        "bugs": 4,
+        "with_info": 4,
+        "with_patch": 4,
+        "with_non_test_py": 4,
+        "with_run_test": 4,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/cookiecutter/cookiecutter"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "fastapi",
+        "bugs": 16,
+        "with_info": 16,
+        "with_patch": 16,
+        "with_non_test_py": 16,
+        "with_run_test": 16,
+        "with_issue_ref": 1,
+        "repo_url": "https://github.com/tiangolo/fastapi"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "httpie",
+        "bugs": 5,
+        "with_info": 5,
+        "with_patch": 5,
+        "with_non_test_py": 5,
+        "with_run_test": 5,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/jakubroztocil/httpie/"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "keras",
+        "bugs": 45,
+        "with_info": 45,
+        "with_patch": 44,
+        "with_non_test_py": 44,
+        "with_run_test": 45,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/keras-team/keras"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "luigi",
+        "bugs": 33,
+        "with_info": 33,
+        "with_patch": 33,
+        "with_non_test_py": 33,
+        "with_run_test": 33,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/spotify/luigi"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "matplotlib",
+        "bugs": 30,
+        "with_info": 30,
+        "with_patch": 30,
+        "with_non_test_py": 30,
+        "with_run_test": 30,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/matplotlib/matplotlib"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "pandas",
+        "bugs": 169,
+        "with_info": 169,
+        "with_patch": 169,
+        "with_non_test_py": 168,
+        "with_run_test": 169,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/pandas-dev/pandas"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "sanic",
+        "bugs": 5,
+        "with_info": 5,
+        "with_patch": 5,
+        "with_non_test_py": 5,
+        "with_run_test": 5,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/huge-success/sanic"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "scrapy",
+        "bugs": 40,
+        "with_info": 40,
+        "with_patch": 40,
+        "with_non_test_py": 40,
+        "with_run_test": 40,
+        "with_issue_ref": 7,
+        "repo_url": "https://github.com/scrapy/scrapy"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "spacy",
+        "bugs": 10,
+        "with_info": 10,
+        "with_patch": 10,
+        "with_non_test_py": 10,
+        "with_run_test": 10,
+        "with_issue_ref": 3,
+        "repo_url": "https://github.com/explosion/spaCy"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "thefuck",
+        "bugs": 32,
+        "with_info": 32,
+        "with_patch": 32,
+        "with_non_test_py": 32,
+        "with_run_test": 32,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/nvbn/thefuck"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "tornado",
+        "bugs": 16,
+        "with_info": 16,
+        "with_patch": 16,
+        "with_non_test_py": 16,
+        "with_run_test": 16,
+        "with_issue_ref": 5,
+        "repo_url": "https://github.com/tornadoweb/tornado"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "tqdm",
+        "bugs": 9,
+        "with_info": 9,
+        "with_patch": 9,
+        "with_non_test_py": 9,
+        "with_run_test": 9,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/tqdm/tqdm"
+      },
+      {
+        "dataset": "BugsInPy",
+        "language": "Python",
+        "project": "youtube-dl",
+        "bugs": 43,
+        "with_info": 43,
+        "with_patch": 43,
+        "with_non_test_py": 43,
+        "with_run_test": 43,
+        "with_issue_ref": 0,
+        "repo_url": "https://github.com/ytdl-org/youtube-dl"
+      }
+    ],
+    "totals": {
+      "bugs": 501,
+      "with_info": 501,
+      "with_patch": 500,
+      "with_non_test_py": 499,
+      "with_run_test": 501,
+      "with_issue_ref": 16
+    }
+  }
+}

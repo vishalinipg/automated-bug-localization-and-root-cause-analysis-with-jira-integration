@@ -1,0 +1,42 @@
+{
+  "A_plain": {
+    "n_bugs": 20,
+    "all_citations_valid_rate": 0.9,
+    "citation_line_precision": 1.0,
+    "total_citations": 3,
+    "valid_citations": 3,
+    "mean_latency_ms": 3173.49,
+    "category_distribution": {
+      "other": 12,
+      "null_or_missing_value": 8
+    }
+  },
+  "B_retrieved": {
+    "n_bugs": 20,
+    "all_citations_valid_rate": 0.9,
+    "citation_line_precision": 0.9592,
+    "total_citations": 49,
+    "valid_citations": 47,
+    "mean_latency_ms": 5854.82,
+    "category_distribution": {
+      "resource_or_concurrency": 5,
+      "null_or_missing_value": 9,
+      "incorrect_condition_or_logic": 2,
+      "other": 3,
+      "configuration_or_environment": 1
+    }
+  },
+  "C_oracle": {
+    "n_bugs": 20,
+    "all_citations_valid_rate": 0.95,
+    "citation_line_precision": 0.9643,
+    "total_citations": 28,
+    "valid_citations": 27,
+    "mean_latency_ms": 4576.61,
+    "category_distribution": {
+      "other": 11,
+      "null_or_missing_value": 8,
+      "resource_or_concurrency": 1
+    }
+  }
+}
